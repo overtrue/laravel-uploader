@@ -22,6 +22,8 @@ jobs:
             dependencies: highest
           - php: '8.5'
             dependencies: highest
+          - php: '8.6'
+            dependencies: highest
     name: PHP ${{ matrix.php }} / Laravel 13 / ${{ matrix.dependencies }}
     steps:
       - uses: actions/checkout@v4
@@ -65,6 +67,8 @@ jobs:
             }
           '
           composer check-platform-reqs
+          composer show guzzlehttp/guzzle
+          composer audit --no-dev
           composer audit
       - name: Check style
         run: composer check-style
