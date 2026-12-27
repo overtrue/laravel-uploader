@@ -9,7 +9,7 @@
   ],
   "require": {
     "php": "^8.3",
-    "laravel/framework": "^13.30",
+    "laravel/framework": "^13.46.0",
     "ext-json": "*"
   },
   "conflict": {
