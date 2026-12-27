@@ -2,7 +2,7 @@
 
 ## Runtime requirements
 
-Version 4 requires PHP 8.3 or later within PHP 8, and Laravel 13.30 or later within Laravel 13. Laravel 9–12 and PHP 8.2 are no longer supported by this major version.
+Version 4 requires PHP 8.3 or later within PHP 8. Version 4.0.0 originally required Laravel 13.30 or later within Laravel 13; the security update raises that minimum to Laravel 13.46.0. Laravel 9–12 and PHP 8.2 are no longer supported by this major version.
 
 Upgrade the application and its other dependencies before requiring `overtrue/laravel-uploader:^4.0`.
 
