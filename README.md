@@ -7,7 +7,7 @@
 ## Requirements
 
 - PHP `^8.3`
-- Laravel `^13.30`
+- Laravel `^13.46.0` (security-patched releases)
 
 Upgrading from 3.x? Read [the 4.0 migration guide](MIGRATING.md), especially the new failed-write exception contract.
 
@@ -117,7 +117,7 @@ composer check-style
 composer audit
 ```
 
-CI verifies Laravel 13 with lowest compatible dependencies on PHP 8.3, and highest compatible dependencies on PHP 8.3, 8.4, and 8.5. The lowest dependency set is checked on the minimum PHP runtime: older transitive dependencies can emit deprecations on PHP 8.4/8.5. Deprecations are not suppressed. Tests use temporary local storage and mocked remote disks; they require no cloud-storage credentials.
+CI verifies Laravel 13 with lowest compatible dependencies on PHP 8.3, and highest compatible dependencies on PHP 8.3, 8.4, 8.5, and 8.6. The lowest dependency set is checked on the minimum PHP runtime: older transitive dependencies can emit deprecations on PHP 8.4/8.5. Deprecations are not suppressed. Tests use temporary local storage and mocked remote disks; they require no cloud-storage credentials.
 
 ## Recommend clients
 
